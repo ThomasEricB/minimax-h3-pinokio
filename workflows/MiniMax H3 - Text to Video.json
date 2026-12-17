@@ -1,19 +1,19 @@
 {
   "id": "e3f2b845-8f2c-4b5a-9caf-eac1029d3e7e",
   "revision": 0,
-  "last_node_id": 127,
-  "last_link_id": 255,
+  "last_node_id": 130,
+  "last_link_id": 261,
   "nodes": [
     {
       "id": 92,
       "type": "SaveVideo",
       "pos": [
-        -660,
-        4840
+        -650,
+        4830
       ],
       "size": [
-        1070,
-        714.060606060606
+        1060,
+        780
       ],
       "flags": {},
       "order": 5,
@@ -55,11 +55,11 @@
       "type": "MarkdownNote",
       "pos": [
         -1550,
-        4840
+        4830
       ],
       "size": [
-        260,
-        370
+        270,
+        530
       ],
       "flags": {},
       "order": 0,
@@ -78,45 +78,18 @@
       "bgcolor": "#000"
     },
     {
-      "id": 117,
-      "type": "MarkdownNote",
-      "pos": [
-        -2030,
-        5390
-      ],
-      "size": [
-        450,
-        490
-      ],
-      "flags": {},
-      "order": 1,
-      "mode": 0,
-      "inputs": [],
-      "outputs": [],
-      "title": "Note: Model Links",
-      "properties": {},
-      "widgets_values": [
-        "## Model Links\n\n**vae**\n\n- [minimax_h3_video_vae_fp16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_fp16.safetensors)\n- [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors)\n\n**diffusion_models**\n\n- [minimax_h3_fl2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors)\n\n**text_encoders**\n\n- [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors)\n\n\n## Model Storage Location\n\n```\n📂 ComfyUI/\n├── 📂 models/\n│   ├── 📂 vae/\n│   │   ├── minimax_h3_video_vae_fp16.safetensors\n│   │   └── minimax_h3_audio_vae_fp32.safetensors\n│   ├── 📂 diffusion_models/\n│   │   └── minimax_h3_fl2va_pruned_int8_convrot.safetensors\n│   └── 📂 text_encoders/\n│       └── qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors\n```\n\n## Report Issue\n\nNote: Please update ComfyUI first ([guide](https://docs.comfy.org/installation/update_comfyui)) and prepare required models. Desktop/Cloud updates follow stable releases, so some nightly-supported models may not be available yet.\n\n- Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)\n- UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)\n- Workflow issues: [workflow_templates/issues](https://github.com/Comfy-Org/workflow_templates/issues)\n"
-      ],
-      "widgets_values_named": {
-        "text": "## Model Links\n\n**vae**\n\n- [minimax_h3_video_vae_fp16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_fp16.safetensors)\n- [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors)\n\n**diffusion_models**\n\n- [minimax_h3_fl2va_pruned_int8_convrot.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors)\n\n**text_encoders**\n\n- [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors)\n\n\n## Model Storage Location\n\n```\n📂 ComfyUI/\n├── 📂 models/\n│   ├── 📂 vae/\n│   │   ├── minimax_h3_video_vae_fp16.safetensors\n│   │   └── minimax_h3_audio_vae_fp32.safetensors\n│   ├── 📂 diffusion_models/\n│   │   └── minimax_h3_fl2va_pruned_int8_convrot.safetensors\n│   └── 📂 text_encoders/\n│       └── qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors\n```\n\n## Report Issue\n\nNote: Please update ComfyUI first ([guide](https://docs.comfy.org/installation/update_comfyui)) and prepare required models. Desktop/Cloud updates follow stable releases, so some nightly-supported models may not be available yet.\n\n- Cannot run / runtime errors: [ComfyUI/issues](https://github.com/comfyanonymous/ComfyUI/issues)\n- UI / frontend issues: [ComfyUI_frontend/issues](https://github.com/Comfy-Org/ComfyUI_frontend/issues)\n- Workflow issues: [workflow_templates/issues](https://github.com/Comfy-Org/workflow_templates/issues)\n"
-      },
-      "color": "#222",
-      "bgcolor": "#000"
-    },
-    {
       "id": 116,
       "type": "MarkdownNote",
       "pos": [
-        -2030,
-        4840
+        -2100,
+        4830
       ],
       "size": [
-        450,
-        490
+        520,
+        540
       ],
       "flags": {},
-      "order": 2,
+      "order": 1,
       "mode": 0,
       "inputs": [],
       "outputs": [],
@@ -136,14 +109,14 @@
       "type": "ResolutionSelector",
       "pos": [
         -1550,
-        5260
+        5420
       ],
       "size": [
         270,
         170
       ],
       "flags": {},
-      "order": 3,
+      "order": 2,
       "mode": 0,
       "showAdvanced": true,
       "inputs": [],
@@ -184,11 +157,11 @@
       "type": "4c314f31-ecda-4b08-ae98-faaba1bf613f",
       "pos": [
         -1200,
-        4840
+        4830
       ],
       "size": [
-        500,
-        730
+        510,
+        780
       ],
       "flags": {},
       "order": 4,
@@ -323,44 +296,65 @@
         1344,
         768,
         5,
-        19.6722412109375,
+        10.6722412109375,
         "res_multistep",
         "simple",
-        419874356641334,
-        "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
-        "qwen3vl_4b_bf16.safetensors",
+        640959305565019,
+        "minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors",
+        "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf",
         "minimax_h3_video_vae_fp16.safetensors",
         "minimax_h3_audio_vae_fp32.safetensors",
         "Standard",
-        4096
+        4096,
+        "comfy kitchen attention"
       ],
       "widgets_values_named": {
         "prompt": "Two adult fantasy warriors in a stylized choreographed duel on a rain-slicked rooftop at night. One channels crackling blue-white energy, the other radiant orange light. They close the distance at high speed, exchanging blocks, parries, and glancing sweeps of glowing energy blades, then meet in a mid-air clash that bursts into colored sparks, light trails, and scattering rain. Sweeping camera, dramatic close-ups on hands and faces, exaggerated stylized motion, vibrant rim lighting, high contrast, ending on a heroic standoff pose. Non-violent stylized action, no blood, no injury, no gore, no weapons contact with bodies. Original character designs.",
         "width": 1344,
         "height": 768,
         "value_1": 5,
-        "steps": 19.6722412109375,
+        "steps": 10.6722412109375,
         "sampler_name": "res_multistep",
         "scheduler": "simple",
-        "noise_seed": 419874356641334,
-        "unet_name": "minimax_h3_fl2va_pruned_int8_convrot.safetensors",
-        "clip_name": "qwen3vl_4b_bf16.safetensors",
+        "noise_seed": 640959305565019,
+        "unet_name": "minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors",
+        "clip_name": "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf",
         "vae_name": "minimax_h3_video_vae_fp16.safetensors",
         "vae_name_1": "minimax_h3_audio_vae_fp32.safetensors",
         "kitchen_v_memory_mode": "Standard",
-        "chunk_rows": 4096
+        "chunk_rows": 4096,
+        "attention": "comfy kitchen attention"
       }
+    },
+    {
+      "id": 129,
+      "type": "MarkdownNote",
+      "pos": [
+        -2100,
+        5420
+      ],
+      "size": [
+        520,
+        454.93408851631887
+      ],
+      "flags": {},
+      "order": 3,
+      "mode": 0,
+      "inputs": [],
+      "outputs": [],
+      "title": "Note: Model Links",
+      "properties": {},
+      "widgets_values": [
+        "## Model Links\n[🤗 Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3)\n\n**vae**\n\n- [minimax_h3_video_vae_fp16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_fp16.safetensors)\n- [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors)\n\n**diffusion_models**\n\n- [minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors](https://huggingface.co/chfm/minimax-h3-fused-turbo-int8-convrot/resolve/main/diffusion_models/minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors?download=true)\n\n**text_encoders**\n\n- [Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf](https://huggingface.co/nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF/resolve/main/Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf)\n\n## Model Storage Location\n\n```\n📂 app/\n├── 📂 models/\n│   ├── 📂 vae/\n│   │   ├── minimax_h3_video_vae_fp16.safetensors\n│   │   └── minimax_h3_audio_vae_fp32.safetensors\n│   ├── 📂 diffusion_models/\n│   │   └── minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors\n│   ├── 📂 text_encoders/\n│   │   └── Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf\n```"
+      ],
+      "widgets_values_named": {
+        "text": "## Model Links\n[🤗 Comfy-Org/MiniMax-H3](https://huggingface.co/Comfy-Org/MiniMax-H3)\n\n**vae**\n\n- [minimax_h3_video_vae_fp16.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_video_vae_fp16.safetensors)\n- [minimax_h3_audio_vae_fp32.safetensors](https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/vae/minimax_h3_audio_vae_fp32.safetensors)\n\n**diffusion_models**\n\n- [minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors](https://huggingface.co/chfm/minimax-h3-fused-turbo-int8-convrot/resolve/main/diffusion_models/minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors?download=true)\n\n**text_encoders**\n\n- [Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf](https://huggingface.co/nif0/Qwen3-VL-32B-Instruct-MiniMax-H3-GGUF/resolve/main/Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf)\n\n## Model Storage Location\n\n```\n📂 app/\n├── 📂 models/\n│   ├── 📂 vae/\n│   │   ├── minimax_h3_video_vae_fp16.safetensors\n│   │   └── minimax_h3_audio_vae_fp32.safetensors\n│   ├── 📂 diffusion_models/\n│   │   └── minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors\n│   ├── 📂 text_encoders/\n│   │   └── Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf\n```"
+      },
+      "color": "#222",
+      "bgcolor": "#000"
     }
   ],
   "links": [
-    [
-      194,
-      105,
-      0,
-      92,
-      0,
-      "VIDEO"
-    ],
     [
       219,
       115,
@@ -376,6 +370,14 @@
       105,
       1,
       "INT"
+    ],
+    [
+      194,
+      105,
+      0,
+      92,
+      0,
+      "VIDEO"
     ]
   ],
   "groups": [],
@@ -386,8 +388,8 @@
         "version": 1,
         "state": {
           "lastGroupId": 4,
-          "lastNodeId": 127,
-          "lastLinkId": 255,
+          "lastNodeId": 130,
+          "lastLinkId": 261,
           "lastRerouteId": 0
         },
         "revision": 0,
@@ -396,8 +398,8 @@
         "inputNode": {
           "id": -10,
           "bounding": [
-            -2809.2710887849394,
-            4706.725185969224,
+            -2790,
+            4670,
             189.17578125,
             368
           ]
@@ -405,8 +407,8 @@
         "outputNode": {
           "id": -20,
           "bounding": [
-            670,
-            4780,
+            890,
+            4720,
             128,
             68
           ]
@@ -420,8 +422,8 @@
               197
             ],
             "pos": [
-              -2644.0953075349394,
-              4730.725185969224
+              -2624.82421875,
+              4694
             ]
           },
           {
@@ -432,8 +434,8 @@
               200
             ],
             "pos": [
-              -2644.0953075349394,
-              4750.725185969224
+              -2624.82421875,
+              4714
             ]
           },
           {
@@ -444,8 +446,8 @@
               201
             ],
             "pos": [
-              -2644.0953075349394,
-              4770.725185969224
+              -2624.82421875,
+              4734
             ]
           },
           {
@@ -457,8 +459,8 @@
             ],
             "label": "duration",
             "pos": [
-              -2644.0953075349394,
-              4790.725185969224
+              -2624.82421875,
+              4754
             ]
           },
           {
@@ -469,8 +471,8 @@
               229
             ],
             "pos": [
-              -2644.0953075349394,
-              4810.725185969224
+              -2624.82421875,
+              4774
             ]
           },
           {
@@ -482,8 +484,8 @@
             ],
             "label": "sampler",
             "pos": [
-              -2644.0953075349394,
-              4830.725185969224
+              -2624.82421875,
+              4794
             ]
           },
           {
@@ -494,8 +496,8 @@
               231
             ],
             "pos": [
-              -2644.0953075349394,
-              4850.725185969224
+              -2624.82421875,
+              4814
             ]
           },
           {
@@ -506,8 +508,8 @@
               207
             ],
             "pos": [
-              -2644.0953075349394,
-              4870.725185969224
+              -2624.82421875,
+              4834
             ]
           },
           {
@@ -518,8 +520,8 @@
               221
             ],
             "pos": [
-              -2644.0953075349394,
-              4890.725185969224
+              -2624.82421875,
+              4854
             ]
           },
           {
@@ -527,11 +529,11 @@
             "name": "clip_name",
             "type": "COMBO",
             "linkIds": [
-              227
+              256
             ],
             "pos": [
-              -2644.0953075349394,
-              4910.725185969224
+              -2624.82421875,
+              4874
             ]
           },
           {
@@ -542,8 +544,8 @@
               223
             ],
             "pos": [
-              -2644.0953075349394,
-              4930.725185969224
+              -2624.82421875,
+              4894
             ]
           },
           {
@@ -555,8 +557,8 @@
             ],
             "label": "audio_vae",
             "pos": [
-              -2644.0953075349394,
-              4950.725185969224
+              -2624.82421875,
+              4914
             ]
           },
           {
@@ -567,8 +569,8 @@
               195
             ],
             "pos": [
-              -2644.0953075349394,
-              4970.725185969224
+              -2624.82421875,
+              4934
             ]
           },
           {
@@ -579,8 +581,8 @@
               196
             ],
             "pos": [
-              -2644.0953075349394,
-              4990.725185969224
+              -2624.82421875,
+              4954
             ]
           },
           {
@@ -591,8 +593,8 @@
               246
             ],
             "pos": [
-              -2644.0953075349394,
-              5010.725185969224
+              -2624.82421875,
+              4974
             ]
           },
           {
@@ -603,8 +605,20 @@
               247
             ],
             "pos": [
-              -2644.0953075349394,
-              5030.725185969224
+              -2624.82421875,
+              4994
+            ]
+          },
+          {
+            "id": "c047af85-d081-4343-9ac3-16d3464b881b",
+            "name": "attention",
+            "type": "COMBO",
+            "linkIds": [
+              261
+            ],
+            "pos": [
+              0,
+              0
             ]
           }
         ],
@@ -618,8 +632,8 @@
             ],
             "localized_name": "VIDEO",
             "pos": [
-              694,
-              4804
+              914,
+              4744
             ]
           }
         ],
@@ -629,11 +643,11 @@
             "id": 11,
             "type": "VAELoader",
             "pos": [
-              -2484.6177514425076,
-              4969.999999999999
+              -2470,
+              4940
             ],
             "size": [
-              640,
+              270,
               70
             ],
             "flags": {},
@@ -684,15 +698,15 @@
             "id": 24,
             "type": "VAELoader",
             "pos": [
-              -2484.6177514425076,
-              5099.999999999999
+              -2470,
+              5080
             ],
             "size": [
-              650,
+              270,
               70
             ],
             "flags": {},
-            "order": 10,
+            "order": 9,
             "mode": 0,
             "inputs": [
               {
@@ -738,8 +752,8 @@
             "id": 23,
             "type": "VAEDecodeAudio",
             "pos": [
-              -50,
-              4880
+              170,
+              4820
             ],
             "size": [
               230,
@@ -748,7 +762,7 @@
             "flags": {
               "collapsed": false
             },
-            "order": 9,
+            "order": 8,
             "mode": 0,
             "inputs": [
               {
@@ -784,8 +798,8 @@
             "id": 10,
             "type": "VAEDecode",
             "pos": [
-              -50,
-              4760
+              170,
+              4700
             ],
             "size": [
               230,
@@ -830,15 +844,15 @@
             "id": 17,
             "type": "KSamplerSelect",
             "pos": [
-              -790,
-              4910
+              -570,
+              4850
             ],
             "size": [
               370,
               70
             ],
             "flags": {},
-            "order": 8,
+            "order": 7,
             "mode": 0,
             "inputs": [
               {
@@ -878,8 +892,8 @@
             "id": 9,
             "type": "BasicScheduler",
             "pos": [
-              -790,
-              5030
+              -570,
+              4970
             ],
             "size": [
               370,
@@ -893,7 +907,7 @@
                 "localized_name": "model",
                 "name": "model",
                 "type": "MODEL",
-                "link": 245
+                "link": 260
               },
               {
                 "localized_name": "scheduler",
@@ -944,15 +958,15 @@
             "id": 14,
             "type": "SamplerCustomAdvanced",
             "pos": [
-              -360,
-              4820
+              -140,
+              4760
             ],
             "size": [
               230,
               140
             ],
             "flags": {},
-            "order": 5,
+            "order": 4,
             "mode": 0,
             "inputs": [
               {
@@ -1013,22 +1027,22 @@
             "id": 16,
             "type": "BasicGuider",
             "pos": [
-              -790,
-              4800
+              -570,
+              4740
             ],
             "size": [
               360,
               60
             ],
             "flags": {},
-            "order": 7,
+            "order": 6,
             "mode": 0,
             "inputs": [
               {
                 "localized_name": "model",
                 "name": "model",
                 "type": "MODEL",
-                "link": 244
+                "link": 259
               },
               {
                 "localized_name": "conditioning",
@@ -1057,15 +1071,15 @@
             "id": 15,
             "type": "RandomNoise",
             "pos": [
-              -790,
-              4660
+              -570,
+              4600
             ],
             "size": [
               360,
               90
             ],
             "flags": {},
-            "order": 6,
+            "order": 5,
             "mode": 0,
             "inputs": [
               {
@@ -1106,15 +1120,15 @@
             "id": 91,
             "type": "CreateVideo",
             "pos": [
-              260,
-              4790
+              480,
+              4730
             ],
             "size": [
               270,
-              126
+              174
             ],
             "flags": {},
-            "order": 11,
+            "order": 10,
             "mode": 0,
             "inputs": [
               {
@@ -1149,41 +1163,45 @@
             "widgets_values": [
               24,
               8,
-              "sRGB"
+              "sRGB",
+              "auto",
+              "none"
             ],
             "widgets_values_named": {
               "fps": 24,
               "bit_depth": 8,
-              "color_space": "sRGB"
+              "color_space": "sRGB",
+              "chroma_subsampling": "auto",
+              "codec": "none"
             }
           },
           {
             "id": 107,
             "type": "ComfyMathExpression",
             "pos": [
-              -1710,
-              5300
+              -1450,
+              4770
             ],
             "size": [
               360,
               160
             ],
             "flags": {
-              "collapsed": false
+              "collapsed": true
             },
-            "order": 13,
+            "order": 12,
             "mode": 0,
             "inputs": [
               {
                 "label": "a",
-                "localized_name": "values.a",
+                "localized_name": "a",
                 "name": "values.a",
                 "type": "FLOAT,INT,BOOLEAN",
                 "link": 205
               },
               {
                 "label": "b",
-                "localized_name": "values.b",
+                "localized_name": "b",
                 "name": "values.b",
                 "shape": 7,
                 "type": "FLOAT,INT,BOOLEAN",
@@ -1228,15 +1246,17 @@
             "id": 111,
             "type": "PrimitiveFloat",
             "pos": [
-              -2020,
-              5300
+              -1730,
+              4770
             ],
             "size": [
               270,
               70
             ],
-            "flags": {},
-            "order": 14,
+            "flags": {
+              "collapsed": true
+            },
+            "order": 13,
             "mode": 0,
             "inputs": [
               {
@@ -1276,11 +1296,11 @@
             "id": 6,
             "type": "UNETLoader",
             "pos": [
-              -2484.6177514425076,
-              4629.999999999999
+              -2470,
+              4590
             ],
             "size": [
-              640,
+              270,
               90
             ],
             "flags": {},
@@ -1332,22 +1352,22 @@
             "id": 104,
             "type": "MiniMaxH3ImageToVideo",
             "pos": [
-              -1290,
-              4650
+              -1070,
+              4590
             ],
             "size": [
               410,
               510
             ],
             "flags": {},
-            "order": 12,
+            "order": 11,
             "mode": 0,
             "inputs": [
               {
                 "localized_name": "clip",
                 "name": "clip",
                 "type": "CLIP",
-                "link": 249
+                "link": 257
               },
               {
                 "localized_name": "vae",
@@ -1443,120 +1463,18 @@
             }
           },
           {
-            "id": 13,
-            "type": "CLIPLoader",
-            "pos": [
-              -2484.6177514425076,
-              4779.999999999999
-            ],
-            "size": [
-              640,
-              120
-            ],
-            "flags": {},
-            "order": 4,
-            "mode": 0,
-            "inputs": [
-              {
-                "localized_name": "clip_name",
-                "name": "clip_name",
-                "type": "COMBO",
-                "widget": {
-                  "name": "clip_name"
-                },
-                "link": 227
-              }
-            ],
-            "outputs": [
-              {
-                "localized_name": "CLIP",
-                "name": "CLIP",
-                "type": "CLIP",
-                "links": [
-                  248
-                ]
-              }
-            ],
-            "properties": {
-              "cnr_id": "comfy-core",
-              "ver": "0.30.0",
-              "Node name for S&R": "CLIPLoader",
-              "models": [
-                {
-                  "name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-                  "url": "https://huggingface.co/Comfy-Org/MiniMax-H3/resolve/main/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-                  "directory": "text_encoders"
-                }
-              ]
-            },
-            "widgets_values": [
-              "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-              "krea2",
-              "default"
-            ],
-            "widgets_values_named": {
-              "clip_name": "qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
-              "type": "krea2",
-              "device": "default"
-            }
-          },
-          {
-            "id": 125,
-            "type": "ClipProjApply",
-            "pos": [
-              -1720,
-              4780
-            ],
-            "size": [
-              270,
-              58
-            ],
-            "flags": {},
-            "order": 16,
-            "mode": 0,
-            "inputs": [
-              {
-                "localized_name": "clip",
-                "name": "clip",
-                "type": "CLIP",
-                "link": 248
-              }
-            ],
-            "outputs": [
-              {
-                "localized_name": "clip",
-                "name": "clip",
-                "type": "CLIP",
-                "links": [
-                  249
-                ]
-              }
-            ],
-            "properties": {
-              "cnr_id": "comfyui-clipproj",
-              "ver": "0.1.13",
-              "Node name for S&R": "ClipProjApply"
-            },
-            "widgets_values": [
-              "mmh3-4b-ClipProj-v3.1-mlp.safetensors"
-            ],
-            "widgets_values_named": {
-              "projection": "mmh3-4b-ClipProj-v3.1-mlp.safetensors"
-            }
-          },
-          {
             "id": 124,
             "type": "H3MemoryOptimization",
             "pos": [
-              -1730,
-              4540
+              -2130,
+              4590
             ],
             "size": [
-              305.17578125,
-              154
+              310,
+              157.93727417141045
             ],
             "flags": {},
-            "order": 15,
+            "order": 14,
             "mode": 0,
             "inputs": [
               {
@@ -1566,7 +1484,7 @@
                 "link": 255
               },
               {
-                "localized_name": "chunk_rows",
+                "localized_name": "Activation chunk rows",
                 "name": "chunk_rows",
                 "type": "INT",
                 "widget": {
@@ -1575,7 +1493,7 @@
                 "link": 247
               },
               {
-                "localized_name": "kitchen_v_memory_mode",
+                "localized_name": "Attention memory mode",
                 "name": "kitchen_v_memory_mode",
                 "type": "COMBO",
                 "widget": {
@@ -1590,8 +1508,7 @@
                 "name": "MODEL",
                 "type": "MODEL",
                 "links": [
-                  244,
-                  245
+                  258
                 ]
               }
             ],
@@ -1622,6 +1539,109 @@
             },
             "color": "#223",
             "bgcolor": "#335"
+          },
+          {
+            "id": 128,
+            "type": "CLIPLoaderGGUF",
+            "pos": [
+              -2470,
+              4750
+            ],
+            "size": [
+              270,
+              120
+            ],
+            "flags": {},
+            "order": 15,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "clip_name",
+                "name": "clip_name",
+                "type": "COMBO",
+                "widget": {
+                  "name": "clip_name"
+                },
+                "link": 256
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "CLIP",
+                "name": "CLIP",
+                "type": "CLIP",
+                "links": [
+                  257
+                ]
+              }
+            ],
+            "properties": {
+              "aux_id": "Nif00/ComfyUI-GGUF",
+              "ver": "b6a9358c40e0f36febd6b1b06ec3d1cd0fa82ce7",
+              "Node name for S&R": "CLIPLoaderGGUF"
+            },
+            "widgets_values": [
+              "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf",
+              "minimax"
+            ],
+            "widgets_values_named": {
+              "clip_name": "Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf",
+              "type": "minimax"
+            }
+          },
+          {
+            "id": 130,
+            "type": "ModelAttentionBackend",
+            "pos": [
+              -1790,
+              4590
+            ],
+            "size": [
+              290,
+              90
+            ],
+            "flags": {},
+            "order": 16,
+            "mode": 0,
+            "inputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "link": 258
+              },
+              {
+                "localized_name": "backend",
+                "name": "attention",
+                "type": "COMBO",
+                "widget": {
+                  "name": "attention"
+                },
+                "link": 261
+              }
+            ],
+            "outputs": [
+              {
+                "localized_name": "model",
+                "name": "model",
+                "type": "MODEL",
+                "links": [
+                  259,
+                  260
+                ]
+              }
+            ],
+            "properties": {
+              "cnr_id": "comfy-core",
+              "ver": "0.46.0",
+              "Node name for S&R": "ModelAttentionBackend"
+            },
+            "widgets_values": [
+              "comfy kitchen attention"
+            ],
+            "widgets_values_named": {
+              "attention": "comfy kitchen attention"
+            }
           }
         ],
         "groups": [
@@ -1629,10 +1649,10 @@
             "id": 1,
             "title": "Models",
             "bounding": [
-              -2514.6177514425076,
-              4539.999999999999,
-              700,
-              670
+              -2500,
+              4500,
+              330,
+              680
             ],
             "color": "#3f789e",
             "flags": {}
@@ -1641,8 +1661,8 @@
             "id": 2,
             "title": "Sampling",
             "bounding": [
-              -810,
-              4540,
+              -590,
+              4480,
               690,
               670
             ],
@@ -1653,8 +1673,8 @@
             "id": 3,
             "title": "Conditioning",
             "bounding": [
-              -1320,
-              4540,
+              -1100,
+              4480,
               480,
               670
             ],
@@ -1665,8 +1685,8 @@
             "id": 4,
             "title": "Decoding and create video",
             "bounding": [
-              -90,
-              4540,
+              130,
+              4480,
               670,
               670
             ],
@@ -1820,14 +1840,6 @@
             "type": "INT"
           },
           {
-            "id": 205,
-            "origin_id": 111,
-            "origin_slot": 0,
-            "target_id": 107,
-            "target_slot": 0,
-            "type": "FLOAT"
-          },
-          {
             "id": 206,
             "origin_id": -10,
             "origin_slot": 3,
@@ -1884,14 +1896,6 @@
             "type": "LATENT"
           },
           {
-            "id": 227,
-            "origin_id": -10,
-            "origin_slot": 9,
-            "target_id": 13,
-            "target_slot": 0,
-            "type": "COMBO"
-          },
-          {
             "id": 229,
             "origin_id": -10,
             "origin_slot": 4,
@@ -1916,28 +1920,28 @@
             "type": "COMBO"
           },
           {
-            "id": 244,
-            "origin_id": 124,
+            "id": 255,
+            "origin_id": 6,
             "origin_slot": 0,
-            "target_id": 16,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
-            "id": 245,
-            "origin_id": 124,
-            "origin_slot": 0,
-            "target_id": 9,
-            "target_slot": 0,
-            "type": "MODEL"
-          },
-          {
-            "id": 246,
-            "origin_id": -10,
-            "origin_slot": 14,
             "target_id": 124,
-            "target_slot": 2,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 256,
+            "origin_id": -10,
+            "origin_slot": 9,
+            "target_id": 128,
+            "target_slot": 0,
             "type": "COMBO"
+          },
+          {
+            "id": 257,
+            "origin_id": 128,
+            "origin_slot": 0,
+            "target_id": 104,
+            "target_slot": 0,
+            "type": "CLIP"
           },
           {
             "id": 247,
@@ -1948,28 +1952,52 @@
             "type": "INT"
           },
           {
-            "id": 248,
-            "origin_id": 13,
-            "origin_slot": 0,
-            "target_id": 125,
-            "target_slot": 0,
-            "type": "CLIP"
-          },
-          {
-            "id": 249,
-            "origin_id": 125,
-            "origin_slot": 0,
-            "target_id": 104,
-            "target_slot": 0,
-            "type": "CLIP"
-          },
-          {
-            "id": 255,
-            "origin_id": 6,
-            "origin_slot": 0,
+            "id": 246,
+            "origin_id": -10,
+            "origin_slot": 14,
             "target_id": 124,
+            "target_slot": 2,
+            "type": "COMBO"
+          },
+          {
+            "id": 258,
+            "origin_id": 124,
+            "origin_slot": 0,
+            "target_id": 130,
             "target_slot": 0,
             "type": "MODEL"
+          },
+          {
+            "id": 259,
+            "origin_id": 130,
+            "origin_slot": 0,
+            "target_id": 16,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 260,
+            "origin_id": 130,
+            "origin_slot": 0,
+            "target_id": 9,
+            "target_slot": 0,
+            "type": "MODEL"
+          },
+          {
+            "id": 261,
+            "origin_id": -10,
+            "origin_slot": 16,
+            "target_id": 130,
+            "target_slot": 1,
+            "type": "COMBO"
+          },
+          {
+            "id": 205,
+            "origin_id": 111,
+            "origin_slot": 0,
+            "target_id": 107,
+            "target_slot": 0,
+            "type": "FLOAT"
           }
         ],
         "extra": {}
@@ -1978,7 +2006,7 @@
   },
   "config": {},
   "extra": {
-    "frontendVersion": "1.49.6",
+    "frontendVersion": "1.59.11",
     "VHS_latentpreview": false,
     "VHS_latentpreviewrate": 0,
     "VHS_MetadataImage": true,
@@ -1986,8 +2014,8 @@
     "ds": {
       "scale": 0.6830134553650705,
       "offset": [
-        2121.3198065347874,
-        -4522.19874594754
+        2145.276637130134,
+        -4630.758026673484
       ]
     }
   },

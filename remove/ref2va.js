@@ -6,7 +6,7 @@ module.exports = {
     {
       method: "fs.rm",
       params: {
-        path: "../app/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors"
+        path: "../app/models/diffusion_models/minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors"
       }
     }
   ]

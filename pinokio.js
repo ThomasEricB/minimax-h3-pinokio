@@ -1,7 +1,7 @@
 module.exports = {
   version: "8.0",
   title: "MiniMax H3 ComfyUI",
-  description: "MiniMax H3 omni-modal video generation in ComfyUI. Text/image/video/audio in, video with native 32kHz stereo audio out (768p default, 1080p+ supported). Disk-optimized: pruned INT8 + NVFP4 weights (~63GB instead of ~290GB). NVIDIA only.",
+  description: "MiniMax H3 omni-modal video generation in ComfyUI. Text/image/video/audio in, video with native 32kHz stereo audio out (768p default, 1080p+ supported). Disk-optimized: pruned INT8 + gguf weights (~63GB instead of ~290GB). NVIDIA only.",
   icon: "icon.png",
   menu: async (kernel, info) => {
     let installed = info.exists("app/env")
@@ -12,21 +12,14 @@ module.exports = {
       reset: info.running("reset.js")
     }
     let downloading = [
-      "download/text_encoder_nvfp4.js",
+      "download/text_encoder_gguf.js",
       "download/qwen3_vl_4b.js",
       "download/text_encoder_int8.js",
       "download/vae.js",
-      "download/fl2va.js",
       "download/ref2va.js",
-      "download/fl2va-4steps.js",
-      "download/turbo_lora.js",
-      "download/turbo_lora2.js",
-      "download/clipproj.js",
-      "remove/fl2va.js",
+      "download/swap_lora.js",
       "remove/ref2va.js",
-      "remove/fl2va-4steps.js",
-      "remove/turbo_lora.js",
-      "remove/turbo_lora2.js",
+      "remove/text_encoder_int8.js",
       "workflows.js"
     ]
     let is_downloading = null
@@ -39,16 +32,12 @@ module.exports = {
 
     // Which weights are actually on disk right now -- drives the menu below.
     let has = {
-      fl2va: info.exists("app/models/diffusion_models/minimax_h3_fl2va_pruned_int8_convrot.safetensors"),
-      ref2va: info.exists("app/models/diffusion_models/minimax_h3_ref2va_pruned_int8_convrot.safetensors"),
-      encoder_nvfp4: info.exists("app/models/text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors"),
+      ref2va: info.exists("app/models/diffusion_models/minimax_h3_fused_refdelta_r1024_turbo8_mystic07_int8_convrot.safetensors"),
+      encoder_gguf: info.exists("app/models/text_encoders/Qwen3-VL-32B-Instruct-MiniMax-H3-L0-49-UD-IQ2_XXS.gguf"),
       encoder_int8: info.exists("app/models/text_encoders/qwen3vl_32b_minimax_h3_int8_convrot.safetensors"),
       vae: info.exists("app/models/vae/minimax_h3_video_vae_fp16.safetensors"),
-      turbo_lora: info.exists("app/models/loras/minimax_h3_fl2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors"),
-      turbo_lora2: info.exists("app/models/loras/minimax_h3_ref2v_turbo_8step_v1.0_768p_comfyui_bf16.safetensors"),
       prompt_enhancer: info.exists("app/models/clip/qwen3vl_4b_bf16.safetensors"),
-      fast_video: info.exists("app/models/diffusion_models/minimax_h3_fastvideo_vsa_datafree_1300step_4step_int8_convrot.safetensors"),
-      clipproj: info.exists("app/models/clip_projections/mmh3-4b-ClipProj-v3.1-mlp.safetensors")
+      swap_lora: info.exists("app/models/loras/SS_FaceSwap_MiniMax_H3_REF2VA.safetensors")
     }
 
     if (running.install) {
@@ -105,35 +94,19 @@ module.exports = {
 
       // Only offer what is missing.
       let downloads = []
-      if (!has.fl2va) {
-        downloads.push({
-          icon: "fa-solid fa-download",
-          text: "FL2VA — text / first / last frame (21.0GB)",
-          href: "download/fl2va.js",
-          mode: "refresh"
-        })
-      }
       if (!has.ref2va) {
         downloads.push({
           icon: "fa-solid fa-download",
-          text: "Ref2VA — omni-reference (21.0GB)",
+          text: "Minimax H3 — fused_turbo (21.0GB)",
           href: "download/ref2va.js",
           mode: "refresh"
         })
       }
-      if (!has.fast_video) {
+      if (!has.encoder_gguf) {
         downloads.push({
           icon: "fa-solid fa-download",
-          text: "FastVideo — experimental (22.0GB)",
-          href: "download/fl2va-4steps.js",
-          mode: "refresh"
-        })
-      }
-      if (!has.encoder_nvfp4) {
-        downloads.push({
-          icon: "fa-solid fa-download",
-          text: "NVFP4 text encoder — [NVIDIA ONLY] (15.7GB)",
-          href: "download/text_encoder_nvfp4.js",
+          text: "GGUF text encoder — (7GB)",
+          href: "download/text_encoder_gguf.js",
           mode: "refresh"
         })
       }
@@ -153,84 +126,41 @@ module.exports = {
           mode: "refresh"
         })
       }
-      if (!has.turbo_lora) {
-        downloads.push({
-          icon: "fa-solid fa-download",
-          text: "Turbo LoRA - fl2va (1.96GB)",
-          href: "download/turbo_lora.js",
-          mode: "refresh"
-        })
-      }
-      if (!has.turbo_lora2) {
-        downloads.push({
-          icon: "fa-solid fa-download",
-          text: "Turbo LoRA - ref2va (1.96GB)",
-          href: "download/turbo_lora2.js",
-          mode: "refresh"
-        })
-      }
       if (!has.prompt_enhancer) {
         downloads.push({
           icon: "fa-solid fa-download",
-          text: "Prompt Enhancer (8.88GB)",
+          text: "Prompt Enhancer (8.9GB)",
           href: "download/qwen3_vl_4b.js",
           mode: "refresh"
         })
       }
-      if (!has.clipproj) {
+      if (!has.swap_lora) {
         downloads.push({
           icon: "fa-solid fa-download",
-          text: "Clip Projecction model [AMD ONLY] (503MB)",
-          href: "download/clipproj.js",
+          text: "Face Swap Lora (65MB)",
+          href: "download/swap_lora.js",
           mode: "refresh"
         })
       }
 
       // Each variant is independently removable -- 21GB back per click.
       let removals = []
-      if (has.fl2va) {
-        removals.push({
-          icon: "fa-regular fa-trash-can",
-          text: "Delete FL2VA weights (frees 21.0GB)",
-          href: "remove/fl2va.js",
-          mode: "refresh",
-          confirm: "Delete the FL2VA transformer? You can re-download it later."
-        })
-      }
       if (has.ref2va) {
         removals.push({
           icon: "fa-regular fa-trash-can",
-          text: "Delete Ref2VA weights (frees 21.0GB)",
+          text: "Delete Minimax H3 — fused_turbo weights (frees 21.0GB)",
           href: "remove/ref2va.js",
           mode: "refresh",
-          confirm: "Delete the Ref2VA transformer? You can re-download it later."
+          confirm: "Delete the Minimax H3 — fused_turbo weights? You can re-download them later."
         })
       }
-      if (has.fast_video) {
+       if (has.encoder_int8) {
         removals.push({
           icon: "fa-regular fa-trash-can",
-          text: "Delete FastVideo — experimental (frees 22.0GB)",
-          href: "remove/fl2va-4steps.js",
+          text: "Delete int8 text encoder (frees 27.0GB)",
+          href: "remove/text_encoder_int8.js",
           mode: "refresh",
-          confirm: "Delete the FastVideo model, needed for Turbo workflows? You can re-download it later."
-        })
-      }
-      if (has.turbo_lora) {
-        removals.push({
-          icon: "fa-regular fa-trash-can",
-          text: "Delete Turbo LoRA - fl2va (frees 1.96GB)",
-          href: "remove/turbo_lora.js",
-          mode: "refresh",
-          confirm: "Delete the fl2va Turbo LoRA, needed for Turbo workflows? You can re-download it later."
-        })
-      }
-      if (has.turbo_lora2) {
-        removals.push({
-          icon: "fa-regular fa-trash-can",
-          text: "Delete Turbo LoRA - ref2va (frees 1.96GB)",
-          href: "remove/turbo_lora2.js",
-          mode: "refresh",
-          confirm: "Delete the ref2va Turbo LoRA, needed for Turbo workflows? You can re-download it later."
+          confirm: "Delete the int8 text encoder? You can re-download them later."
         })
       }
 

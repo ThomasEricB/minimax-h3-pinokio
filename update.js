@@ -62,25 +62,25 @@ module.exports = {
         ],
       }
     },
-    // Install ComfyUI-ClipProjection Nodes
+    // Install ComfyUI-GGUF Nodes
     {
-      when: "{{!exists('app/custom_nodes/ComfyUI-ClipProj')}}",
+      when: "{{!exists('app/custom_nodes/ComfyUI-GGUF')}}",
       method: "shell.run",
       params: {
         path: "app/custom_nodes",
         message: [
-          "git clone https://github.com/nicolab28/ComfyUI-ClipProj"
+          "git clone https://github.com/Nif00/ComfyUI-GGUF"
         ],
       }
     },
-    // Install KJNodes
+    // Install VideoHelperSuite Nodes
     {
-      when: "{{platform === 'win32' && gpu === 'nvidia' && !exists('app/custom_nodes/ComfyUI-KJNodes')}}",
+      when: "{{!exists('app/custom_nodes/ComfyUI-VideoHelperSuite')}}",
       method: "shell.run",
       params: {
         path: "app/custom_nodes",
         message: [
-          "git clone https://github.com/kijai/ComfyUI-KJNodes"
+          "git clone https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite"
         ],
       }
     },
@@ -115,15 +115,14 @@ module.exports = {
     {
       method: "shell.run",
       params: {
-        path: "app/custom_nodes/ComfyUI-ClipProj",
+        path: "app/custom_nodes/ComfyUI-GGUF",
         message: "git pull"
       }
     },
     {
-      when: "{{platform === 'win32' && gpu === 'nvidia'}}",
       method: "shell.run",
       params: {
-        path: "app/custom_nodes/ComfyUI-KJNodes",
+        path: "app/custom_nodes/ComfyUI-VideoHelperSuite",
         message: "git pull",
       }
     },
@@ -148,12 +147,23 @@ module.exports = {
       }
     },
     {
-      when: "{{platform === 'win32' && gpu === 'nvidia'}}",
       method: "shell.run",
       params: {
         venv: "../../env",
-        path: "app/custom_nodes/ComfyUI-KJNodes",
-        message: [ "uv pip install -r requirements.txt", ]
+        path: "app/custom_nodes/ComfyUI-GGUF",
+        message: [
+          "uv pip install -r requirements.txt"
+        ]
+      }
+    },
+    {
+      method: "shell.run",
+      params: {
+        venv: "../../env",
+        path: "app/custom_nodes/ComfyUI-VideoHelperSuite",
+        message: [
+          "uv pip install -r requirements.txt",
+        ]
       }
     },
     // Re-assert the cu130 pins after requirements.txt, so a future change to
@@ -167,6 +177,18 @@ module.exports = {
           venv: "env",
           path: "app"
         }
+      }
+    },
+    {
+      method: "script.start",
+      params: {
+        uri: "models.js"
+      }
+    },
+    {
+      method: "script.start",
+      params: {
+        uri: "rm_old_wf.js"
       }
     },
     {

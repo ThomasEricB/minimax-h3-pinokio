@@ -88,35 +88,46 @@ module.exports = {
         ],
       }
     },
-    // Install ComfyUI-ClipProjection Nodes
+    // Install ComfyUI-GGUF Nodes
     {
-      when: "{{!exists('app/custom_nodes/ComfyUI-ClipProj')}}",
+      when: "{{!exists('app/custom_nodes/ComfyUI-GGUF')}}",
       method: "shell.run",
       params: {
         path: "app/custom_nodes",
         message: [
-          "git clone https://github.com/nicolab28/ComfyUI-ClipProj"
-        ],
-      }
-    },
-    // Install KJNodes
-    {
-      when: "{{platform === 'win32' && gpu === 'nvidia' && !exists('app/custom_nodes/ComfyUI-KJNodes')}}",
-      method: "shell.run",
-      params: {
-        path: "app/custom_nodes",
-        message: [
-          "git clone https://github.com/kijai/ComfyUI-KJNodes"
+          "git clone https://github.com/Nif00/ComfyUI-GGUF"
         ],
       }
     },
     {
-      when: "{{platform === 'win32' && gpu === 'nvidia'}}",
       method: "shell.run",
       params: {
         venv: "../../env",
-        path: "app/custom_nodes/ComfyUI-KJNodes",
-        message: [ "uv pip install -r requirements.txt", ]
+        path: "app/custom_nodes/ComfyUI-GGUF",
+        message: [
+          "uv pip install -r requirements.txt"
+        ]
+      }
+    },
+    // Install VideoHelperSuite Nodes
+    {
+      when: "{{!exists('app/custom_nodes/ComfyUI-VideoHelperSuite')}}",
+      method: "shell.run",
+      params: {
+        path: "app/custom_nodes",
+        message: [
+          "git clone https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite"
+        ],
+      }
+    },
+    {
+      method: "shell.run",
+      params: {
+        venv: "../../env",
+        path: "app/custom_nodes/ComfyUI-VideoHelperSuite",
+        message: [
+          "uv pip install -r requirements.txt"
+        ]
       }
     },
     // Must run AFTER requirements.txt so its pins win. ComfyUI's requirements
@@ -174,12 +185,11 @@ module.exports = {
         uri: "workflows.js"
       }
     },
-    // ~85 GB total. Shared encoder + VAEs first, then each transformer.
+    // ~24 GB total. Shared encoder + VAEs first, then each transformer.
     {
-      when: "{{platform === 'win32' && gpu === 'nvidia'}}",
       method: "script.start",
       params: {
-        uri: "download/text_encoder_nvfp4.js"
+        uri: "download/text_encoder_gguf.js"
       }
     },
     {
@@ -197,37 +207,13 @@ module.exports = {
     {
       method: "script.start",
       params: {
-        uri: "download/fl2va.js"
-      }
-    },
-    {
-      method: "script.start",
-      params: {
         uri: "download/ref2va.js"
       }
     },
     {
       method: "script.start",
       params: {
-        uri: "download/fl2va-4steps.js"
-      }
-    },
-    {
-      method: "script.start",
-      params: {
-        uri: "download/turbo_lora.js"
-      }
-    },
-    {
-      method: "script.start",
-      params: {
-        uri: "download/turbo_lora2.js"
-      }
-    },
-    {
-      method: "script.start",
-      params: {
-        uri: "download/clipproj.js"
+        uri: "download/swap_lora.js"
       }
     }
   ]

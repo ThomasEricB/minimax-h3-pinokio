@@ -34,50 +34,8 @@ module.exports = {
     {
       method: "fs.copy",
       params: {
-        src: "workflows/MiniMax H3 - Text to Video (NVIDIA).json",
-        dest: "app/user/default/workflows/MiniMax H3 - Text to Video (NVIDIA).json"
-      }
-    },
-    {
-      method: "fs.copy",
-      params: {
-        src: "workflows/MiniMax H3 - Text to Video - Turbo.json",
-        dest: "app/user/default/workflows/MiniMax H3 - Text to Video - Turbo.json"
-      }
-    },
-    {
-      method: "fs.copy",
-      params: {
-        src: "workflows/MiniMax H3 - Text to Video - Turbo (NVIDIA).json",
-        dest: "app/user/default/workflows/MiniMax H3 - Text to Video - Turbo (NVIDIA).json"
-      }
-    },
-    {
-      method: "fs.copy",
-      params: {
         src: "workflows/MiniMax H3 - Image to Video.json",
         dest: "app/user/default/workflows/MiniMax H3 - Image to Video.json"
-      }
-    },
-    {
-      method: "fs.copy",
-      params: {
-        src: "workflows/MiniMax H3 - Image to Video (NVIDIA).json",
-        dest: "app/user/default/workflows/MiniMax H3 - Image to Video (NVIDIA).json"
-      }
-    },
-    {
-      method: "fs.copy",
-      params: {
-        src: "workflows/MiniMax H3 - Image to Video - Turbo.json",
-        dest: "app/user/default/workflows/MiniMax H3 - Image to Video - Turbo.json"
-      }
-    },
-    {
-      method: "fs.copy",
-      params: {
-        src: "workflows/MiniMax H3 - Image to Video - Turbo (NVIDIA).json",
-        dest: "app/user/default/workflows/MiniMax H3 - Image to Video - Turbo (NVIDIA).json"
       }
     },
     {
@@ -90,34 +48,6 @@ module.exports = {
     {
       method: "fs.copy",
       params: {
-        src: "workflows/MiniMax H3 - Reference to Video (NVIDIA).json",
-        dest: "app/user/default/workflows/MiniMax H3 - Reference to Video (NVIDIA).json"
-      }
-    },
-    {
-      method: "fs.copy",
-      params: {
-        src: "workflows/MiniMax H3 - Reference to Video - Turbo.json",
-        dest: "app/user/default/workflows/MiniMax H3 - Reference to Video - Turbo.json"
-      }
-    },
-    {
-      method: "fs.copy",
-      params: {
-        src: "workflows/MiniMax H3 - Reference to Video - Turbo (NVIDIA).json",
-        dest: "app/user/default/workflows/MiniMax H3 - Reference to Video - Turbo (NVIDIA).json"
-      }
-    },
-    {
-      method: "fs.copy",
-      params: {
-        src: "workflows/MiniMax H3 - Lipsync (NVIDIA).json",
-        dest: "app/user/default/workflows/MiniMax H3 - Lipsync (NVIDIA).json"
-      }
-    },
-    {
-      method: "fs.copy",
-      params: {
         src: "workflows/MiniMax H3 - Lipsync.json",
         dest: "app/user/default/workflows/MiniMax H3 - Lipsync.json"
       }
@@ -125,15 +55,8 @@ module.exports = {
     {
       method: "fs.copy",
       params: {
-        src: "workflows/MiniMax H3 - Lipsync - Turbo.json",
-        dest: "app/user/default/workflows/MiniMax H3 - Lipsync - Turbo.json"
-      }
-    },
-    {
-      method: "fs.copy",
-      params: {
-        src: "workflows/MiniMax H3 - Lipsync - Turbo (NVIDIA).json",
-        dest: "app/user/default/workflows/MiniMax H3 - Lipsync - Turbo (NVIDIA).json"
+        src: "workflows/MiniMax H3 - Subject Swap.json",
+        dest: "app/user/default/workflows/MiniMax H3 - Subject Swap.json"
       }
     },
     {
@@ -169,6 +92,27 @@ module.exports = {
       params: {
         src: "assets/red_superboy_on_city_roof.png",
         dest: "app/input/red_superboy_on_city_roof.png"
+      }
+    },
+    {
+      method: "fs.copy",
+      params: {
+        src: "assets/Drum1.mp4",
+        dest: "app/input/Drum1.mp4"
+      }
+    },
+    {
+      method: "fs.copy",
+      params: {
+        src: "assets/Drum2.mp4",
+        dest: "app/input/Drum2.mp4"
+      }
+    },
+    {
+      method: "fs.copy",
+      params: {
+        src: "assets/Fox.png",
+        dest: "app/input/Fox.png"
       }
     }
   ]

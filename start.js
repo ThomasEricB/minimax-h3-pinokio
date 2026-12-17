@@ -13,7 +13,7 @@ module.exports = {
         },
         path: "app",
         message: [
-          "python main.py"
+          "python main.py --disable-pinned-memory"
         ],
         on: [{
           // ComfyUI prints "Starting server" and the URL on SEPARATE lines, so a
